@@ -1,3 +1,7 @@
+# gs-tools: duplicate post removed
+/blog/replace-repair-garage-door-springs/  /blog/replace-or-repair-garage-door-springs-fishers/  301
+/blog/replace-garage-door-bottom-seal/  /blog/when-to-replace-garage-door-bottom-fishers/  301
+
 # gs-tools: /blogs/ moved to /blog/
 /blogs           /blog/                 301
 /blogs/*         /blog/:splat           301
