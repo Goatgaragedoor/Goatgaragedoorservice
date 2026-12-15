@@ -57,6 +57,7 @@ const jsonLd = schema ? JSON.stringify(schema).replace(/</g, '\\u003c') : null;
 		<meta name="twitter:description" content={description} />
 		<meta name="twitter:image" content={`${site.domain}/og.jpg`} />
 		{jsonLd && <script type="application/ld+json" set:html={jsonLd} />}
+		<script is:inline src="/holiday-offer.js" defer></script>
 	</head>
 	<body>
 		<Header />
